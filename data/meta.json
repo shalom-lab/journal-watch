@@ -1,61 +1,66 @@
 {
-  "lastCrawlAt": "2026-11-01T08:28:11.210Z",
+  "lastCrawlAt": "2026-12-01T18:21:27.916Z",
   "journals": {
     "nejm": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
       "rawCount": 100,
       "keptCount": 1
     },
     "lancet": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
       "rawCount": 100,
       "keptCount": 0
     },
     "jama": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 47,
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 41,
       "keptCount": 1
     },
     "bmj": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
       "rawCount": 100,
       "keptCount": 0
     },
     "influenza-other-resp-viruses": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 41,
-      "keptCount": 26
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 0,
+      "keptCount": 26,
+      "error": "Crossref fetch failed for influenza-other-resp-viruses: HTTP 429"
     },
     "vaccine": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 100,
-      "keptCount": 1
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 0,
+      "keptCount": 1,
+      "error": "Crossref fetch failed for vaccine: HTTP 429"
     },
     "nature-medicine": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 100,
-      "keptCount": 0
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 0,
+      "keptCount": 0,
+      "error": "Crossref fetch failed for nature-medicine: HTTP 429"
     },
     "lancet-infectious-diseases": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 100,
-      "keptCount": 0
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 0,
+      "keptCount": 0,
+      "error": "Crossref fetch failed for lancet-infectious-diseases: HTTP 429"
     },
     "lancet-respiratory-medicine": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
       "rawCount": 0,
       "keptCount": 0,
       "error": "Crossref fetch failed for lancet-respiratory-medicine: HTTP 429"
     },
     "lancet-public-health": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 65,
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 60,
       "keptCount": 0
     },
     "european-respiratory-journal": {
-      "lastCrawlAt": "2026-11-01T08:28:11.210Z",
-      "rawCount": 94,
-      "keptCount": 0
+      "lastCrawlAt": "2026-12-01T18:21:27.916Z",
+      "rawCount": 0,
+      "keptCount": 0,
+      "error": "Crossref fetch failed for european-respiratory-journal: HTTP 429"
     }
   }
 }

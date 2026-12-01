@@ -1,0 +1,1388 @@
+{
+  "journalId": "bmj",
+  "fetchedAt": "2026-12-01T18:21:29.590Z",
+  "articles": [
+    {
+      "id": "doi:10.1136/bmj-2026-101632",
+      "journalId": "bmj",
+      "title": "US Army’s Iowa lead explosion raises concerns over long term exposure",
+      "authors": [
+        "Rob Reddick"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101632",
+      "doi": "10.1136/bmj-2026-101632",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101550",
+      "journalId": "bmj",
+      "title": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
+      "authors": [
+        "Katharine Lang"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101550",
+      "doi": "10.1136/bmj-2026-101550",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101601",
+      "journalId": "bmj",
+      "title": "John Launer: Seeing the medical world from the outside",
+      "authors": [
+        "John Launer"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101601",
+      "doi": "10.1136/bmj-2026-101601",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101638",
+      "journalId": "bmj",
+      "title": "Half of NHS areas in England use pain level to restrict hip and knee surgery",
+      "authors": [
+        "Jacqui Wise"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101638",
+      "doi": "10.1136/bmj-2026-101638",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101628",
+      "journalId": "bmj",
+      "title": "Helen Salisbury: When to stop investigating",
+      "authors": [
+        "Helen Salisbury"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101628",
+      "doi": "10.1136/bmj-2026-101628",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101630",
+      "journalId": "bmj",
+      "title": "Polygenic embryo screening for complex traits is scientifically and ethically dubious",
+      "authors": [
+        "Isabella Badini",
+        "Rosa Cheesman",
+        "Neil M Davies"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101630",
+      "doi": "10.1136/bmj-2026-101630",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101639",
+      "journalId": "bmj",
+      "title": "Flu vaccination is a professional responsibility for healthcare staff",
+      "authors": [
+        "Thomas Waite",
+        "Rosie Cronin"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101639",
+      "doi": "10.1136/bmj-2026-101639",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101424",
+      "journalId": "bmj",
+      "title": "Accelerated continuous theta burst stimulation targeting left primary motor cortex for children with autism spectrum disorder: multicentre randomised sham controlled trial",
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101424",
+      "doi": "10.1136/bmj-2026-101424",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101644",
+      "journalId": "bmj",
+      "title": "BMA demands pause of “ill judged” plan to cut Scotland’s health boards from 14 to two",
+      "authors": [
+        "Bryan Christie"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101644",
+      "doi": "10.1136/bmj-2026-101644",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101641",
+      "journalId": "bmj",
+      "title": "Texas hospital is sued over refusal to recover organs from registered donor after family objects",
+      "authors": [
+        "Leslie Liang"
+      ],
+      "publishedAt": "2026-12-01",
+      "url": "https://doi.org/10.1136/bmj-2026-101641",
+      "doi": "10.1136/bmj-2026-101641",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101582",
+      "journalId": "bmj",
+      "title": "Health politics and policy in the United States after the 2026 midterm election",
+      "authors": [
+        "Scott L Greer"
+      ],
+      "publishedAt": "2026-11-30",
+      "url": "https://doi.org/10.1136/bmj-2026-101582",
+      "doi": "10.1136/bmj-2026-101582",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101635",
+      "journalId": "bmj",
+      "title": "Gaza: Two MSF workers killed by Israeli drone strike, charity says",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-30",
+      "url": "https://doi.org/10.1136/bmj-2026-101635",
+      "doi": "10.1136/bmj-2026-101635",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101633",
+      "journalId": "bmj",
+      "title": "NHS England rolls out blood test to identify “mystery” cancers",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-30",
+      "url": "https://doi.org/10.1136/bmj-2026-101633",
+      "doi": "10.1136/bmj-2026-101633",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101594",
+      "journalId": "bmj",
+      "title": "The NHS benefits from good bureaucracy",
+      "authors": [
+        "Kevin Orr",
+        "Margaret McCartney"
+      ],
+      "publishedAt": "2026-11-30",
+      "url": "https://doi.org/10.1136/bmj-2026-101594",
+      "doi": "10.1136/bmj-2026-101594",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101629",
+      "journalId": "bmj",
+      "title": "Resident doctors could strike again, new BMA committee chair warns",
+      "authors": [
+        "Gareth Iacobucci"
+      ],
+      "publishedAt": "2026-11-30",
+      "url": "https://doi.org/10.1136/bmj-2026-101629",
+      "doi": "10.1136/bmj-2026-101629",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101620",
+      "journalId": "bmj",
+      "title": "Flu: Hospital and intensive care admissions up 80% as trusts declare critical incidents",
+      "authors": [
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101620",
+      "doi": "10.1136/bmj-2026-101620",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101618",
+      "journalId": "bmj",
+      "title": "Jim Mackey: Corridor care has been “normalised,” says NHS chief",
+      "authors": [
+        "Gareth Iacobucci"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101618",
+      "doi": "10.1136/bmj-2026-101618",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101614",
+      "journalId": "bmj",
+      "title": "The edge of AI chaos: how technology became the poacher and gamekeeper of research integrity",
+      "authors": [
+        "Kamran Abbasi"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101614",
+      "doi": "10.1136/bmj-2026-101614",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101617",
+      "journalId": "bmj",
+      "title": "Child born with male and female genitalia can legally have surgery to live as a boy, judge rules",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101617",
+      "doi": "10.1136/bmj-2026-101617",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101621",
+      "journalId": "bmj",
+      "title": "The return of measles is about more than political rhetoric",
+      "authors": [
+        "Lucinda Hiam"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101621",
+      "doi": "10.1136/bmj-2026-101621",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101625",
+      "journalId": "bmj",
+      "title": "Physician assistants: GMC is “deliberately” ignoring Leng review over doctor-PA distinction, BMA warns",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101625",
+      "doi": "10.1136/bmj-2026-101625",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101613",
+      "journalId": "bmj",
+      "title": "GMC data leak: Doctor highlights hypocrisy as regulator says no staff are under investigation",
+      "authors": [
+        "Gareth Iacobucci",
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101613",
+      "doi": "10.1136/bmj-2026-101613",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101439",
+      "journalId": "bmj",
+      "title": "The GPs arrested for exposing racial discrimination in the NHS",
+      "authors": [
+        "Sophie Willis"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101439",
+      "doi": "10.1136/bmj-2026-101439",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101623",
+      "journalId": "bmj",
+      "title": "Scotland’s chief medical officer resigns amid surgical deaths row",
+      "authors": [
+        "Bryan Christie"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101623",
+      "doi": "10.1136/bmj-2026-101623",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101591",
+      "journalId": "bmj",
+      "title": "WHO’s updated health workforce code: welcome, with caution",
+      "authors": [
+        "Pieternella Pieterse",
+        "Niamh Humphries",
+        "Julia Lohmann"
+      ],
+      "publishedAt": "2026-11-27",
+      "url": "https://doi.org/10.1136/bmj-2026-101591",
+      "doi": "10.1136/bmj-2026-101591",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101607",
+      "journalId": "bmj",
+      "title": "Milburn’s NEET review—what questions remain unanswered?",
+      "authors": [
+        "Adrian O’Dowd",
+        "Gareth Iacobucci"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101607",
+      "doi": "10.1136/bmj-2026-101607",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101521",
+      "journalId": "bmj",
+      "title": "Ashok Venkatesh Mokashi",
+      "authors": [
+        "Nisha Mokashi"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101521",
+      "doi": "10.1136/bmj-2026-101521",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101595",
+      "journalId": "bmj",
+      "title": "British doctor in Gaza bombing tells how colleague was killed",
+      "authors": [
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101595",
+      "doi": "10.1136/bmj-2026-101595",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101520",
+      "journalId": "bmj",
+      "title": "Christopher Stephen Garrard",
+      "authors": [
+        "Kathy Garrard",
+        "Charles Hinds",
+        "Oliver Dyar"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101520",
+      "doi": "10.1136/bmj-2026-101520",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101612",
+      "journalId": "bmj",
+      "title": "Ebola: Gavi secures 1.5 million vaccine doses as health workers flee violence in DRC",
+      "authors": [
+        "Luke Taylor"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101612",
+      "doi": "10.1136/bmj-2026-101612",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101605",
+      "journalId": "bmj",
+      "title": "NHS pension scheme changes: Government launches consultation on proposals",
+      "authors": [
+        "Abi Rimmer"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101605",
+      "doi": "10.1136/bmj-2026-101605",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101602",
+      "journalId": "bmj",
+      "title": "Hospital spending in England still outpaces funding for cash starved GPs, report shows",
+      "authors": [
+        "Gareth Iacobucci"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101602",
+      "doi": "10.1136/bmj-2026-101602",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101604",
+      "journalId": "bmj",
+      "title": "Why researchers think listening to music could help during coronary angiography",
+      "authors": [
+        "Abi Rimmer"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101604",
+      "doi": "10.1136/bmj-2026-101604",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101609",
+      "journalId": "bmj",
+      "title": "Cataracts: NICE guidance recommends replacement lenses that could reduce need for follow-up treatment",
+      "authors": [
+        "Abi Rimmer"
+      ],
+      "publishedAt": "2026-11-26",
+      "url": "https://doi.org/10.1136/bmj-2026-101609",
+      "doi": "10.1136/bmj-2026-101609",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101569",
+      "journalId": "bmj",
+      "title": "Canada and Carney’s priorities: a red flag for global health",
+      "authors": [
+        "Lauren Dobson-Hughes",
+        "Valerie Percival"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101569",
+      "doi": "10.1136/bmj-2026-101569",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-085090",
+      "journalId": "bmj",
+      "title": "Advances in the management of myasthenia gravis",
+      "abstract": "Abstract Myasthenia gravis is an autoimmune disorder of the neuromuscular junction characterised by fluctuating fatigable weakness of skeletal muscles. Advances have led to the identification of distinct antibody subtypes and expanding therapeutic options, transforming myasthenia gravis from a disease of significant morbidity and mortality to one that is increasingly manageable. This review presents a comprehensive overview of myasthenia gravis, including its epidemiology, pathogenesis, classification, diagnostic strategies, and treatment modalities. Established therapies are discussed, including acetylcholinesterase inhibitors, corticosteroids, conventional oral immunosuppressants, intravenous immunoglobulin, plasma exchange, B cell depleting agents, complement inhibitors, neonatal fragment crystallisable receptor inhibitors, and thymectomy. A dedicated section highlights emerging treatments. Special considerations for pregnancy, myasthenic crisis, and individualised treatment approaches are emphasised. Physician-patient communication is highlighted as a critical factor in optimising adherence and outcomes. Effective integration of novel therapies into clinical practice depends on a clear understanding of their mechanisms, safety profiles, and applicability across diverse patient populations. As therapeutic complexity increases, improved clinical outcomes will require continued refinement of clinical tools, treatment algorithms, optimal communication strategies, and robust data to guide evidence based decision making.",
+      "authors": [
+        "Nicolaas C Anderson",
+        "Sarah H Berth"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-085090",
+      "doi": "10.1136/bmj-2026-085090",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101585",
+      "journalId": "bmj",
+      "title": "More than 5000 heat associated deaths occurred this summer in England",
+      "authors": [
+        "Jacqui Wise"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101585",
+      "doi": "10.1136/bmj-2026-101585",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101592",
+      "journalId": "bmj",
+      "title": "Gaza: Critically ill children arrive in UK for treatment",
+      "authors": [
+        "Rosa Furneaux",
+        "John Ely"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101592",
+      "doi": "10.1136/bmj-2026-101592",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101597",
+      "journalId": "bmj",
+      "title": "Measles: US deaths reach 14 as Virginia announces first fatality",
+      "authors": [
+        "Alessio Cozzolino"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101597",
+      "doi": "10.1136/bmj-2026-101597",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101583",
+      "journalId": "bmj",
+      "title": "Britons have less sex than a decade ago but sexual health services are still needed, say experts",
+      "authors": [
+        "Jacqui Wise"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101583",
+      "doi": "10.1136/bmj-2026-101583",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101515",
+      "journalId": "bmj",
+      "title": "Beyond the battle: making room for connection",
+      "authors": [
+        "Raman Bedi",
+        "Audrey Shen"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101515",
+      "doi": "10.1136/bmj-2026-101515",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101239",
+      "journalId": "bmj",
+      "title": "Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study",
+      "abstract": "Abstract Objectives To investigate the associations between paternal antidepressant use during spermatogenesis and risk of metabolic disorders in offspring. Design Nationwide population based cohort study. Setting Danish national registers. Participants 1 365 887 liveborn singleton infants in Denmark from 2000 to 2023, followed from birth until 31 December 2023, death, emigration, or first occurrence of outcome, whichever came first. Main outcome measures Metabolic disorders in offspring, including type 2 diabetes, hypertension, hypercholesterolaemia, and overweight or obesity, were identified from hospital and prescription records. Offspring of fathers who took antidepressants during spermatogenesis (three months before pregnancy) were compared with those of fathers who did not take antidepressants during this period and fathers who used antidepressants only during pregnancy to further account for underlying paternal mental health conditions. Associations between paternal antidepressant use and metabolic disorders, collectively and individually, were estimated as propensity score weighted hazard ratios using Cox regression. Results 23 572 (1.7%) offspring were born to fathers who used antidepressants during spermatogenesis. During a mean follow-up of 12.1 years (standard deviation 7.0 years), 18 353 (1.3%) offspring were diagnosed with a metabolic disorder, including 364 whose fathers used antidepressants during spermatogenesis and 17 989 whose fathers did not use antidepressants during this period (1.39 v 1.11 events per 1000 person years, respectively). Offspring whose fathers used antidepressants during spermatogenesis had a slightly higher risk of developing metabolic disorders (weighted hazard ratio 1.20, 95% confidence interval (CI) 1.04 to 1.38) compared with offspring who were unexposed. The associations varied by specific metabolic outcomes, with weighted hazard ratios ranging from 0.81 (95% CI 0.45 to 1.47) for hypercholesterolaemia to 1.64 (95% CI 1.21 to 2.22) for hypertension. However, when compared with offspring of fathers who took antidepressants during the pregnancy period only, no increased risk was found of any metabolic disorders (0.75, 95% CI 0.58 to 0.98) or of specific metabolic disorders. Conclusions The slightly increased risk of metabolic disorders in offspring of fathers using antidepressants during spermatogenesis was probably attributable to underlying paternal mental health disorders. These findings offer reassurance for men treated with antidepressants before pregnancy.",
+      "authors": [
+        "Jinmei Chen",
+        "Nhung T H Trinh",
+        "Hedvig Marie Egeland Nordeng",
+        "Esben Agerbo",
+        "Yongfu Yu",
+        "Lars Henning Pedersen",
+        "Alison C Holloway",
+        "Thomas Munk Laursen",
+        "Tine Brink Henriksen",
+        "Veerle Bergink",
+        "Xiaoqin Liu"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101239",
+      "doi": "10.1136/bmj-2026-101239",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101236",
+      "journalId": "bmj",
+      "title": "Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of neurodevelopmental disorders: Scandinavian multinational cohort study",
+      "abstract": "Abstract Objective To assess whether prenatal exposure to drug treatment for attention deficit/hyperactivity disorder (ADHD) increases the risk of neurodevelopmental disorders in children. Design Population based cohort study. Setting Nationwide register data on births, dispensed drugs, and specialist healthcare diagnoses from Denmark, Norway, and Sweden. Participants 3 643 376 children born in 2000-21 followed up for a median 9 years after birth in Sweden and 10 years in Norway and Denmark. Interventions Prenatal exposure, defined as ≥1 filled prescription for ADHD drug treatment anytime during pregnancy or in the second/third trimester (≥98 days after the last menstrual period). Analyses were also done for monotherapy with methylphenidate, amphetamines, and atomoxetine. Unexposed pregnancies had no filled prescriptions for ADHD drugs during pregnancy. Main outcome measures Neurodevelopmental disorders (any, subgroups, and individual disorders), identified on the basis of inpatient and outpatient diagnoses in specialist healthcare. Propensity score overlap weighted Cox proportional hazards regression was used to estimate adjusted (weighted) hazard ratios and 95% confidence intervals. Data from Denmark were analysed separately, and results were pooled using random effects meta-analysis. Results 7595 (0.2%) children were prenatally exposed to any ADHD drug (5230 methylphenidate, 1510 amphetamines, 553 atomoxetine only). About one third (n=2389) were exposed in the second/third trimester. After control for confounders, neither any nor second/third trimester exposure to ADHD drugs overall or by drug type was associated with increased risk of any neurodevelopmental disorder (weighted hazard ratio 1.05, 95% confidence interval 0.98 to 1.12), behavioural and emotional disorders (1.04, 0.97 to 1.12), or disorders of psychological and intellectual development (1.06, 0.96 to 1.18). Some elevated hazard ratios for infrequent outcomes were observed but not consistently identified across analyses. Conclusions This multinational cohort study found no increased risk of childhood neurodevelopmental disorders associated with prenatal exposure to ADHD drugs. These findings strengthen existing evidence and can assist pregnant people and clinicians in weighing the benefits and risks of such treatment during pregnancy.",
+      "authors": [
+        "Claudia Bruno",
+        "Carolyn E Cesta",
+        "Vidar Hjellvik",
+        "Sinna Pilgaard Ulrichsen",
+        "Marte-Helene Bjørk",
+        "Øystein Karlstad",
+        "Chaitra Srinivas",
+        "Mette Nørgaard",
+        "Johan Reutfors",
+        "Kari Furu",
+        "Helga Zoega",
+        "Jacqueline M Cohen"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101236",
+      "doi": "10.1136/bmj-2026-101236",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101588",
+      "journalId": "bmj",
+      "title": "Glyphosate: US lawsuits reaches $7.25bn settlement against Roundup",
+      "authors": [
+        "Leslie Liang"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101588",
+      "doi": "10.1136/bmj-2026-101588",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101556",
+      "journalId": "bmj",
+      "title": "Are 10 year plans a comfort blanket and a delusion?",
+      "authors": [
+        "Richard Smith"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101556",
+      "doi": "10.1136/bmj-2026-101556",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101511",
+      "journalId": "bmj",
+      "title": "How can I tackle my post-holiday inbox?",
+      "authors": [
+        "Abi Rimmer"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101511",
+      "doi": "10.1136/bmj-2026-101511",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101587",
+      "journalId": "bmj",
+      "title": "US pressured the UK into paying higher drug prices; now it wants Germany to follow",
+      "authors": [
+        "Matthew Vogel",
+        "Martin McKee",
+        "Olivier J. Wouters"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101587",
+      "doi": "10.1136/bmj-2026-101587",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101590",
+      "journalId": "bmj",
+      "title": "British Asian surgeon is awarded £100k compensation after losing promotion to white colleague",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101590",
+      "doi": "10.1136/bmj-2026-101590",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101512",
+      "journalId": "bmj",
+      "title": "How to choose a research project—and avoid the common traps",
+      "authors": [
+        "Dimitrios Stylianakis"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101512",
+      "doi": "10.1136/bmj-2026-101512",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101539",
+      "journalId": "bmj",
+      "title": "Inequity is baked into global health architecture: should we dismantle it?",
+      "authors": [
+        "Tanya Doherty",
+        "Wanga Zembe-Mkabile",
+        "Wiedaad Slemming",
+        "Mark Tomlinson"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101539",
+      "doi": "10.1136/bmj-2026-101539",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101506",
+      "journalId": "bmj",
+      "title": "Prenatal ADHD medication and child neurodevelopment",
+      "authors": [
+        "Krista F Huybrechts"
+      ],
+      "publishedAt": "2026-11-25",
+      "url": "https://doi.org/10.1136/bmj-2026-101506",
+      "doi": "10.1136/bmj-2026-101506",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101570",
+      "journalId": "bmj",
+      "title": "Far right Polish politician is indicted for allegedly detaining doctor after she performed an abortion",
+      "authors": [
+        "Sally Howard"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101570",
+      "doi": "10.1136/bmj-2026-101570",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101572",
+      "journalId": "bmj",
+      "title": "UK GPs are most stressed and likely to quit profession, international survey reports",
+      "authors": [
+        "Jacqui Wise"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101572",
+      "doi": "10.1136/bmj-2026-101572",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101513",
+      "journalId": "bmj",
+      "title": "New non-invasive endometriosis tests lack evidence",
+      "authors": [
+        "Dharani K Hapangama",
+        "A Maclean",
+        "H Morton"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101513",
+      "doi": "10.1136/bmj-2026-101513",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101508",
+      "journalId": "bmj",
+      "title": "Calcium and vitamin D: balancing population prevention with safety",
+      "authors": [
+        "Mark J Bolland",
+        "Alison Avenell",
+        "Andrew Grey"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101508",
+      "doi": "10.1136/bmj-2026-101508",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101568",
+      "journalId": "bmj",
+      "title": "Breastfeeding and codeine:\n                    <i>Lancet</i>\n                    retracts influential study",
+      "authors": [
+        "Gareth Iacobucci"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101568",
+      "doi": "10.1136/bmj-2026-101568",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101566",
+      "journalId": "bmj",
+      "title": "GP who saved Premier League footballer struck off for sexual relationship with patient",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101566",
+      "doi": "10.1136/bmj-2026-101566",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101571",
+      "journalId": "bmj",
+      "title": "NHS Grampian: Inquiry will be held over surgical deaths “cover-up”",
+      "authors": [
+        "Bryan Christie"
+      ],
+      "publishedAt": "2026-11-24",
+      "url": "https://doi.org/10.1136/bmj-2026-101571",
+      "doi": "10.1136/bmj-2026-101571",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101543",
+      "journalId": "bmj",
+      "title": "Plastic surgeon who performed operation while suspended is struck off",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101543",
+      "doi": "10.1136/bmj-2026-101543",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101541",
+      "journalId": "bmj",
+      "title": "Healthwatch has narrowly escaped abolition: it must come back stronger",
+      "authors": [
+        "Chris Graham"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101541",
+      "doi": "10.1136/bmj-2026-101541",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101553",
+      "journalId": "bmj",
+      "title": "Lucy Letby case: Key medical witness was barred from treating patients during trial",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101553",
+      "doi": "10.1136/bmj-2026-101553",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101504",
+      "journalId": "bmj",
+      "title": "AI rules for doctors must include organisational responsibility",
+      "authors": [
+        "Girishkumar Modi",
+        "Zeeya Modi"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101504",
+      "doi": "10.1136/bmj-2026-101504",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101565",
+      "journalId": "bmj",
+      "title": "Former NIH scientist has over 30 papers retracted",
+      "authors": [
+        "Leslie Liang"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101565",
+      "doi": "10.1136/bmj-2026-101565",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101564",
+      "journalId": "bmj",
+      "title": "World’s largest AI assisted breast screening trial begins in England",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101564",
+      "doi": "10.1136/bmj-2026-101564",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101411",
+      "journalId": "bmj",
+      "title": "Addressing shortcomings in the management of anaphylaxis",
+      "authors": [
+        "Louise Savic",
+        "Ian Higginson",
+        "Claire Bethune"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101411",
+      "doi": "10.1136/bmj-2026-101411",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-100967",
+      "journalId": "bmj",
+      "title": "Alexandra Adams: the UK’s first deaf-blind doctor",
+      "authors": [
+        "Tharanika Ahillan"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-100967",
+      "doi": "10.1136/bmj-2026-100967",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-100960",
+      "journalId": "bmj",
+      "title": "Practice Pointer: Anaphylaxis: recognition and management",
+      "authors": [
+        "Emma Smith",
+        "Eoin Harty",
+        "Sophie Farooque"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-100960",
+      "doi": "10.1136/bmj-2026-100960",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101379",
+      "journalId": "bmj",
+      "title": "From Gaza to Ukraine: more than four “cruel” attacks on healthcare each day",
+      "authors": [
+        "Canqi Li"
+      ],
+      "publishedAt": "2026-11-23",
+      "url": "https://doi.org/10.1136/bmj-2026-101379",
+      "doi": "10.1136/bmj-2026-101379",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101542",
+      "journalId": "bmj",
+      "title": "GMC data leak: BMA may seek compensation for 223 doctors affected by “unacceptable” breach",
+      "authors": [
+        "Abi Rimmer"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101542",
+      "doi": "10.1136/bmj-2026-101542",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101319",
+      "journalId": "bmj",
+      "title": "How to make the most of your paediatric emergency department placement",
+      "authors": [
+        "Elena Schlesinger",
+        "Giles Armstrong",
+        "Anna de Beer"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101319",
+      "doi": "10.1136/bmj-2026-101319",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101531",
+      "journalId": "bmj",
+      "title": "UK is “dangerously exposed” by reliance on international medical supply chains, committee warns",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101531",
+      "doi": "10.1136/bmj-2026-101531",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101540",
+      "journalId": "bmj",
+      "title": "Resident doctors in Northern Ireland begin latest strike over pay",
+      "authors": [
+        "Adrian O’Dowd"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101540",
+      "doi": "10.1136/bmj-2026-101540",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101529",
+      "journalId": "bmj",
+      "title": "UK-US drug deal: Industry claim of improved access for 15 400 patients is “PR spin,” say experts",
+      "authors": [
+        "Jacqui Wise"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101529",
+      "doi": "10.1136/bmj-2026-101529",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101460",
+      "journalId": "bmj",
+      "title": "Building a stronger NHS: reinstate on-call duties",
+      "authors": [
+        "Stefan D Slater"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101460",
+      "doi": "10.1136/bmj-2026-101460",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101333",
+      "journalId": "bmj",
+      "title": "US restrictions on youth gender care: What is happening to patients, clinicians, and the evidence?",
+      "authors": [
+        "Leslie Liang"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101333",
+      "doi": "10.1136/bmj-2026-101333",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101535",
+      "journalId": "bmj",
+      "title": "Covid origins and Fauci row: Scientists slam “pathetic” attempts to claim officials “ghostwrote” paper",
+      "authors": [
+        "Chris Baraniuk"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101535",
+      "doi": "10.1136/bmj-2026-101535",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101501",
+      "journalId": "bmj",
+      "title": "Capturing the value of antimicrobial resistance innovation",
+      "authors": [
+        "Nina Zhu",
+        "André Abreu",
+        "Raheelah Ahmad",
+        "Alison Holmes"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101501",
+      "doi": "10.1136/bmj-2026-101501",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101527",
+      "journalId": "bmj",
+      "title": "Childhood vaccination rates will keep falling if we fail to improve access, sustain trust, and strengthen accountability",
+      "authors": [
+        "Joan Margaret Walmsey"
+      ],
+      "publishedAt": "2026-11-20",
+      "url": "https://doi.org/10.1136/bmj-2026-101527",
+      "doi": "10.1136/bmj-2026-101527",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101327",
+      "journalId": "bmj",
+      "title": "John Michael Schofield Pearce",
+      "authors": [
+        "Simon Pearce",
+        "David Pearce",
+        "Elizabeth Steinhart"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101327",
+      "doi": "10.1136/bmj-2026-101327",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101476",
+      "journalId": "bmj",
+      "title": "Shaping the future: the breast surgeon inspiring the next generation",
+      "authors": [
+        "Kathy Oxtoby"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101476",
+      "doi": "10.1136/bmj-2026-101476",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101507",
+      "journalId": "bmj",
+      "title": "Martha’s rule might not help those most at risk in emergency departments",
+      "authors": [
+        "Adrian Boyle",
+        "Charlotte Lindsay"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101507",
+      "doi": "10.1136/bmj-2026-101507",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101328",
+      "journalId": "bmj",
+      "title": "Ian Arthur Dennis Bouchier",
+      "authors": [
+        "Anthony Seaton"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101328",
+      "doi": "10.1136/bmj-2026-101328",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101519",
+      "journalId": "bmj",
+      "title": "Neighbourhood support teams: Experts question how NHS will find money or capacity for Yvette Cooper’s new scheme",
+      "authors": [
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101519",
+      "doi": "10.1136/bmj-2026-101519",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101117",
+      "journalId": "bmj",
+      "title": "Violaceous umbilicated papules on the face",
+      "authors": [
+        "Fang-Ying Wang",
+        "Chun-Bing Chen"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101117",
+      "doi": "10.1136/bmj-2026-101117",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101496",
+      "journalId": "bmj",
+      "title": "Rage, rage against the science manipulation complex",
+      "authors": [
+        "Kamran Abbasi"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101496",
+      "doi": "10.1136/bmj-2026-101496",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101517",
+      "journalId": "bmj",
+      "title": "Doctor who gave cancer patient vitamin C injections in Norway is struck off in UK",
+      "authors": [
+        "Clare Dyer"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101517",
+      "doi": "10.1136/bmj-2026-101517",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101329",
+      "journalId": "bmj",
+      "title": "Som Datta Soni",
+      "authors": [
+        "Bill Deakin",
+        "Jaswinder Bamrah"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101329",
+      "doi": "10.1136/bmj-2026-101329",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101475",
+      "journalId": "bmj",
+      "title": "Partha Kar: NICE recommendations need dedicated funding for implementation",
+      "authors": [
+        "Partha Kar"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101475",
+      "doi": "10.1136/bmj-2026-101475",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101417",
+      "journalId": "bmj",
+      "title": "Understanding the threat from evolving strains of meningitis B",
+      "authors": [
+        "Andrew Preston"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101417",
+      "doi": "10.1136/bmj-2026-101417",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101387",
+      "journalId": "bmj",
+      "title": "Brown fat . . . and other stories",
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101387",
+      "doi": "10.1136/bmj-2026-101387",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101442",
+      "journalId": "bmj",
+      "title": "NHS reform: getting the neighbourhood contracts right from the start",
+      "authors": [
+        "Rajesh Varma"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101442",
+      "doi": "10.1136/bmj-2026-101442",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101331",
+      "journalId": "bmj",
+      "title": "Michael Cyril Pietroni",
+      "authors": [
+        "Max Pietroni"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101331",
+      "doi": "10.1136/bmj-2026-101331",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101388",
+      "journalId": "bmj",
+      "title": "Choosing dialysis in older people . . . and other research",
+      "authors": [
+        "Tom Nolan"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101388",
+      "doi": "10.1136/bmj-2026-101388",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101523",
+      "journalId": "bmj",
+      "title": "Covid inquiry: UK was “woefully ill prepared” for Test and Trace and spent £25bn trying to catch up",
+      "authors": [
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-19",
+      "url": "https://doi.org/10.1136/bmj-2026-101523",
+      "doi": "10.1136/bmj-2026-101523",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101482",
+      "journalId": "bmj",
+      "title": "Social media ban: Researchers get £9.3m to study impact on body image, addiction, school engagement, and circumvention",
+      "authors": [
+        "Elisabeth Mahase"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101482",
+      "doi": "10.1136/bmj-2026-101482",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101436",
+      "journalId": "bmj",
+      "title": "Menopause: workplace support should complement good healthcare",
+      "authors": [
+        "Leslie A Kenny"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101436",
+      "doi": "10.1136/bmj-2026-101436",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101484",
+      "journalId": "bmj",
+      "title": "Medicine often mistakes disenchantment for burnout",
+      "authors": [
+        "Iain Beardsell"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101484",
+      "doi": "10.1136/bmj-2026-101484",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101481",
+      "journalId": "bmj",
+      "title": "Abortion: Pro-choice campaigners celebrate pardons",
+      "authors": [
+        "Alison Shepherd"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101481",
+      "doi": "10.1136/bmj-2026-101481",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101474",
+      "journalId": "bmj",
+      "title": "<i>The Pitt</i>\n                    v\n                    <i>ER</i>\n                    lawsuit",
+      "authors": [
+        "Rosa Furneaux"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101474",
+      "doi": "10.1136/bmj-2026-101474",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    },
+    {
+      "id": "doi:10.1136/bmj-2026-101157",
+      "journalId": "bmj",
+      "title": "Physical activity coaching and text messaging for adults with mobility limitations (ComeBACK): hybrid type 1 effectiveness implementation randomised controlled trial",
+      "abstract": "Abstract Objective To evaluate the effectiveness of a physical activity coaching intervention compared with text messaging intervention and waitlist control in adults with mobility limitations. Design Three arm, pragmatic, superiority, hybrid type 1 effectiveness implementation randomised controlled trial. Setting Health services and general communities across five Australian states, 19 December 2018 to 7 March 2023. Participants 512 community dwelling adults (=18 years) who self-reported mobility limitations (difficulty or inability to walk 800 m, with or without a walking aid) but were still able to leave home without physical assistance from another person. Interventions Participants were randomly assigned in a 1:1:1 allocation ratio to: a six month, multicomponent intervention including fortnightly physiotherapist delivered telephone coaching (coaching group, n=172); a six month, multicomponent intervention including regular unidirectional text messages (texting group, n=171); and no intervention for six months, followed by the six month text messaging intervention (waitlist control group, n=169). Participants and physiotherapists were unmasked to group allocation. Main outcome measure The primary outcome was device measured mean daily steps at six months, analysed according to treatment allocation using all available data. Outcome assessors and data analysts were masked to group allocation. Results Participants� mean age was 69 years (standard deviation (SD) 10 years) and 76% (n=388/511) were women. More than half (n=263/508, 51%) of participants reported multiple long term conditions as the main reason for their mobility limitation. At six months, mean daily steps were 931 higher (95% confidence interval 409 to 1452 steps; P=0.001) in the coaching group (mean 7256 (SD 3736) steps) compared with waitlist group (6526 (3003) steps); and 571 steps higher (58 to 1084, P=0.03) compared with the texting group (6529 (3029) steps). Mean daily steps in the texting group were 359 higher (-91 to 810, P=0.12) compared with the waitlist group, but this was not statistically significant. The number of adverse events was similar between groups (11/172 (6%) in the coaching group , 7/171 (4%) in the texting group, and 13/169 (8%) in the waitlist group) and none were serious. Conclusion A person centred coaching intervention produced modest increases in physical activity and was more effective than a less intensive texting intervention or no intervention among adults with mobility limitations. Trial registration Australian New Zealand Clinical Trials Registry NCT12618001983291 .",
+      "authors": [
+        "Louise M N Pearce",
+        "Catherine Sherrington",
+        "Anne Tiedemann",
+        "Rana S Hinman",
+        "Maria Crotty",
+        "Nicholas F Taylor",
+        "Colin J Greaves",
+        "Robert D Herbert",
+        "Kristy P Robledo",
+        "Tammy Hoffmann",
+        "Lisa A Harvey",
+        "Daniel Treacy",
+        "Matthew Jennings",
+        "Andrew Milat",
+        "Kim L Bennell",
+        "Kirsten Howard",
+        "Marina Pinheiro",
+        "Siobhan Wong",
+        "Maayken van den Berg",
+        "Catherine Kirkham",
+        "Elisabeth Ramsay",
+        "Sandra O�Rourke",
+        "Courtney A West",
+        "Geraldine Wallbank",
+        "Roslyn Savage",
+        "Leanne Hassett"
+      ],
+      "publishedAt": "2026-11-18",
+      "url": "https://doi.org/10.1136/bmj-2026-101157",
+      "doi": "10.1136/bmj-2026-101157",
+      "fetchedAt": "2026-12-01T18:21:29.590Z",
+      "source": "crossref"
+    }
+  ]
+}
